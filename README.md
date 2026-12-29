@@ -2,6 +2,8 @@
 
 A lightweight, native Apple silicon image viewer inspired by IrfanView. Built with Swift, AppKit, ImageIO and a statically linked libwebp codec.
 
+![SimplePhotoViewer app screenshot](App%20Screenshot.png)
+
 ## Use
 
 Open a JPEG, PNG, HEIC, TIFF, GIF or WebP image with the app from Finder using **Open With**. To make it the default for a format, use Finder’s **Get Info** → **Open with** → **Change All**.
